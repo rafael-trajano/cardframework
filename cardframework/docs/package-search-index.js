@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.cardframework.core"},{"l":"com.cardframework.core.eventos"},{"l":"com.cardframework.core.excecoes"},{"l":"com.cardframework.games.blackjack"}];updateSearchResults();
